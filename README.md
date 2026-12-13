@@ -25,6 +25,7 @@ This list focuses on practical color resources that help designers and developer
 - [ColorArchive Cultural Palettes](https://colorarchive.org/regions/) - Regional and cultural color palette references with design-context notes.
 - [Dictionary of Colour Combinations](https://github.com/mattdesl/dictionary-of-colour-combinations) - JSON dataset of Sanzo Wada color combinations with RGB, Lab, and hex values.
 - [Iranian Colors](https://github.com/nafasebra/iranian-colors) - Color palette inspired by Iran's nature, architecture, food, and crafts.
+- [lazaward](https://exhibo-art.github.io/lazaward/) - 36 color palettes from historic sites of the Middle East and North Africa, each with a note on where its colors come from. For R and Python.
 - [Hua Mei](https://github.com/DingDean/hua-mei) - Chinese traditional colors packaged for Tailwind CSS.
 - [Pigments](https://github.com/lgienapp/pigments) - Accessible digital color system rooted in traditional artistic pigments, exported to many formats.
 
